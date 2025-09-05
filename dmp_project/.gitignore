@@ -1,0 +1,27 @@
+# Maven build output
+target/
+
+# Logs
+*.log
+logs/
+
+# IntelliJ IDEA
+.idea/
+*.iml
+
+# OS junk files
+.DS_Store
+Thumbs.db
+
+# 1. Ngừng theo dõi file log
+git rm --cached logs/spring-boot-logger-by-date.log
+
+# 2. Thêm file log vào .gitignore để Git bỏ qua
+echo "logs/" >> .gitignore
+
+# 3. Commit việc bỏ theo dõi file
+git add .gitignore
+git commit -m "Ignore log files"
+
+# 4. Thực hiện pull lại
+git pull origin master

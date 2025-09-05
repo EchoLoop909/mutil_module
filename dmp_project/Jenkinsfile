@@ -1,0 +1,39 @@
+pipeline {
+    agent any
+    options {
+    buildDiscarder(logRotator(numToKeepStr: '5'))
+  }
+    environment {
+      IMAGE = "harbor-dxp.demozone.vn/thangdqb/lgsp-edoc-be"
+    }
+  stages {
+    stage('Build') {
+      steps {
+        sh 'echo $DOCKER_CREDENTIALS_PWS'
+          script {
+              sh 'echo $DOCKER_CREDENTIALS_PWS'
+              env.TIMESTRAP = sh(returnStdout: true, script: 'date +%Y%m%d%H%M%S').trim()
+              env.DOCKER_TAG = "${TIMESTRAP}_${BUILD_NUMBER}"
+              sh 'docker build -t $IMAGE:$DOCKER_TAG .'
+          }
+      }
+    }
+    stage('Push') {
+      steps {
+        sh 'docker push $IMAGE:$DOCKER_TAG'
+      }
+    }
+  }
+  post {
+    always {
+      echo 'final ok'
+    }
+
+    success{
+      sh "curl --location 'https://api.telegram.org/bot6741234114:AAHwT-UH_6JHM_CGQDy_NvojPOhcxQ9ti44/sendMessage' --form 'text=\"SUCCESS --> BUILD image lgsp-edoc-BE:$DOCKER_TAG success ❤️❤️❤️😍😍😍\"' --form 'chat_id=\"-4044540087\"'"
+    }
+    failure{
+      sh "curl --location 'https://api.telegram.org/bot6741234114:AAHwT-UH_6JHM_CGQDy_NvojPOhcxQ9ti44/sendMessage' --form 'text=\"FAILED --> BUILD image lgsp-edoc-BE::$DOCKER_TAG failed 💔💔💔😭😭😭\"' --form 'chat_id=\"-4044540087\"'"
+    }
+  }
+}

@@ -1,0 +1,271 @@
+2025-09-05 15:54:40,586 INFO org.springframework.boot.StartupInfoLogger [main] Starting SpringbootApplication using Java 11.0.27 on hieph-B360M-D2V with PID 38941 (/home/hieph/Documents/Project/gs-multi-module/complete/dmp_project/target/classes started by hieph in /home/hieph/Documents/Project/gs-multi-module/complete)
+2025-09-05 15:54:40,593 DEBUG org.springframework.boot.StartupInfoLogger [main] Running with Spring Boot v2.7.18, Spring v5.3.31
+2025-09-05 15:54:40,594 INFO org.springframework.boot.SpringApplication [main] No active profile set, falling back to 1 default profile: "default"
+2025-09-05 15:54:47,724 DEBUG org.springframework.web.filter.GenericFilterBean [main] Filter 'authenticationJwtTokenFilter' configured for use
+2025-09-05 15:54:47,725 DEBUG org.springframework.web.filter.GenericFilterBean [main] Filter 'tenantFilter' configured for use
+2025-09-05 15:54:52,415 ERROR org.springframework.boot.diagnostics.LoggingFailureAnalysisReporter [main] 
+
+***************************
+APPLICATION FAILED TO START
+***************************
+
+Description:
+
+Web server failed to start. Port 1234 was already in use.
+
+Action:
+
+Identify and stop the process that's listening on port 1234 or configure this application to listen on another port.
+
+2025-09-05 15:55:17,410 INFO org.springframework.boot.StartupInfoLogger [main] Starting SpringbootApplication using Java 11.0.27 on hieph-B360M-D2V with PID 39154 (/home/hieph/Documents/Project/gs-multi-module/complete/dmp_project/target/classes started by hieph in /home/hieph/Documents/Project/gs-multi-module/complete)
+2025-09-05 15:55:17,412 DEBUG org.springframework.boot.StartupInfoLogger [main] Running with Spring Boot v2.7.18, Spring v5.3.31
+2025-09-05 15:55:17,413 INFO org.springframework.boot.SpringApplication [main] No active profile set, falling back to 1 default profile: "default"
+2025-09-05 15:55:21,481 DEBUG org.springframework.web.filter.GenericFilterBean [main] Filter 'authenticationJwtTokenFilter' configured for use
+2025-09-05 15:55:21,482 DEBUG org.springframework.web.filter.GenericFilterBean [main] Filter 'tenantFilter' configured for use
+2025-09-05 15:55:25,389 INFO org.springframework.boot.StartupInfoLogger [main] Started SpringbootApplication in 8.352 seconds (JVM running for 8.941)
+2025-09-05 15:55:41,224 INFO bkav.com.springboot.security.jwt.AuthTokenFilter [http-nio-6541-exec-3] jwt eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJhZG1pbiIsInRva2VuRXhwaXJlVGltZSI6IjIwMjUtMDgtMTlUMTY6MzU6MTMuNTM4MTU5IiwiYW1yIjpbIkJhc2ljQXV0aGVudGljYXRvciJdLCJyb2xlcyI6W10sImlzcyI6Imh0dHBzOi8vaXMtZHhwLmRlbW96b25lLnZuL29hdXRoMi90b2tlbiIsInVzZXJJZCI6NjcsInNpZCI6ImRhMzI3MzYzLTkyMmEtNDExNi1hMWNhLWI5NTQwYjFiZTRmMCIsImF1ZCI6IjRmUTZ0YjFzOWRpa0gxbXRHVXFpYjR6RmJwZ2EiLCJvcmdfaWQiOiIxMDA4NGE4ZC0xMTNmLTQyMTEtYTBkNS1lZmUzNmIwODIyMTEiLCJvcmdhbml6YXRpb24iOiJhZG1pbiIsIm9yZ19uYW1lIjoiU3VwZXIiLCJleHAiOjE3NTU1OTYxMTMsImlhdCI6MTc1NTU5NDMxMywidGVuYW50IjoiMWYyOTg3YjQtODJhNS00MWVmLTkxYTAtOWNkOTVlNWE1OGQ1In0.JNMu3wnSif4W_MjJd-D_2NxkdwzO14A2lbRauZIwYfc
+2025-09-05 15:55:41,267 INFO bkav.com.springboot.tenant.TenantInterceptor [http-nio-6541-exec-3] ✅ Enabling tenant filter with tenantId: 1f2987b4-82a5-41ef-91a0-9cd95e5a58d5
+2025-09-05 15:55:41,269 INFO bkav.com.springboot.tenant.TenantInterceptor [http-nio-6541-exec-3] ✅ Tenant filter enabled successfully
+2025-09-05 15:55:41,308 INFO bkav.com.springboot.security.jwt.AuthTokenFilter [http-nio-6541-exec-5] jwt eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJhZG1pbiIsInRva2VuRXhwaXJlVGltZSI6IjIwMjUtMDgtMTlUMTY6MzU6MTMuNTM4MTU5IiwiYW1yIjpbIkJhc2ljQXV0aGVudGljYXRvciJdLCJyb2xlcyI6W10sImlzcyI6Imh0dHBzOi8vaXMtZHhwLmRlbW96b25lLnZuL29hdXRoMi90b2tlbiIsInVzZXJJZCI6NjcsInNpZCI6ImRhMzI3MzYzLTkyMmEtNDExNi1hMWNhLWI5NTQwYjFiZTRmMCIsImF1ZCI6IjRmUTZ0YjFzOWRpa0gxbXRHVXFpYjR6RmJwZ2EiLCJvcmdfaWQiOiIxMDA4NGE4ZC0xMTNmLTQyMTEtYTBkNS1lZmUzNmIwODIyMTEiLCJvcmdhbml6YXRpb24iOiJhZG1pbiIsIm9yZ19uYW1lIjoiU3VwZXIiLCJleHAiOjE3NTU1OTYxMTMsImlhdCI6MTc1NTU5NDMxMywidGVuYW50IjoiMWYyOTg3YjQtODJhNS00MWVmLTkxYTAtOWNkOTVlNWE1OGQ1In0.JNMu3wnSif4W_MjJd-D_2NxkdwzO14A2lbRauZIwYfc
+2025-09-05 15:55:41,309 INFO bkav.com.springboot.tenant.TenantInterceptor [http-nio-6541-exec-5] ✅ Enabling tenant filter with tenantId: 1f2987b4-82a5-41ef-91a0-9cd95e5a58d5
+2025-09-05 15:55:41,309 INFO bkav.com.springboot.tenant.TenantInterceptor [http-nio-6541-exec-5] ✅ Tenant filter enabled successfully
+2025-09-05 16:01:36,245 INFO org.springframework.boot.StartupInfoLogger [main] Starting SpringbootApplication using Java 11.0.27 on hieph-B360M-D2V with PID 39767 (/home/hieph/Documents/Project/gs-multi-module/complete/dmp_project/target/classes started by hieph in /home/hieph/Documents/Project/gs-multi-module/complete)
+2025-09-05 16:01:36,251 DEBUG org.springframework.boot.StartupInfoLogger [main] Running with Spring Boot v2.7.18, Spring v5.3.31
+2025-09-05 16:01:36,252 INFO org.springframework.boot.SpringApplication [main] No active profile set, falling back to 1 default profile: "default"
+2025-09-05 16:01:41,204 DEBUG org.springframework.web.filter.GenericFilterBean [main] Filter 'authenticationJwtTokenFilter' configured for use
+2025-09-05 16:01:41,205 DEBUG org.springframework.web.filter.GenericFilterBean [main] Filter 'tenantFilter' configured for use
+2025-09-05 16:01:46,047 INFO org.springframework.boot.StartupInfoLogger [main] Started SpringbootApplication in 10.449 seconds (JVM running for 11.339)
+2025-09-05 16:01:49,900 INFO org.springframework.boot.StartupInfoLogger [main] Starting DemoApplication using Java 11.0.27 on hieph-B360M-D2V with PID 39974 (/home/hieph/Documents/Project/gs-multi-module/complete/dmp_project/target/classes started by hieph in /home/hieph/Documents/Project/gs-multi-module/complete)
+2025-09-05 16:01:49,902 DEBUG org.springframework.boot.StartupInfoLogger [main] Running with Spring Boot v2.7.18, Spring v5.3.31
+2025-09-05 16:01:49,903 INFO org.springframework.boot.SpringApplication [main] No active profile set, falling back to 1 default profile: "default"
+2025-09-05 16:01:55,064 ERROR org.springframework.boot.diagnostics.LoggingFailureAnalysisReporter [main] 
+
+***************************
+APPLICATION FAILED TO START
+***************************
+
+Description:
+
+Web server failed to start. Port 6541 was already in use.
+
+Action:
+
+Identify and stop the process that's listening on port 6541 or configure this application to listen on another port.
+
+2025-09-05 16:02:43,201 INFO org.springframework.boot.StartupInfoLogger [main] Starting DemoApplication using Java 11.0.27 on hieph-B360M-D2V with PID 40127 (/home/hieph/Documents/Project/gs-multi-module/complete/dmp_project/target/classes started by hieph in /home/hieph/Documents/Project/gs-multi-module/complete)
+2025-09-05 16:02:43,213 DEBUG org.springframework.boot.StartupInfoLogger [main] Running with Spring Boot v2.7.18, Spring v5.3.31
+2025-09-05 16:02:43,216 INFO org.springframework.boot.SpringApplication [main] No active profile set, falling back to 1 default profile: "default"
+2025-09-05 16:02:48,187 INFO org.springframework.boot.StartupInfoLogger [main] Started DemoApplication in 5.503 seconds (JVM running for 6.142)
+2025-09-05 16:13:31,501 INFO org.springframework.boot.StartupInfoLogger [main] Starting DemoApplication using Java 11.0.27 on hieph-B360M-D2V with PID 41341 (/home/hieph/Documents/Project/gs-multi-module/complete/dmp_project/target/classes started by hieph in /home/hieph/Documents/Project/gs-multi-module/complete)
+2025-09-05 16:13:31,503 DEBUG org.springframework.boot.StartupInfoLogger [main] Running with Spring Boot v2.7.18, Spring v5.3.31
+2025-09-05 16:13:31,504 INFO org.springframework.boot.SpringApplication [main] No active profile set, falling back to 1 default profile: "default"
+2025-09-05 16:13:37,066 INFO org.springframework.boot.StartupInfoLogger [main] Started DemoApplication in 6.276 seconds (JVM running for 7.268)
+2025-09-05 16:13:41,630 INFO org.springframework.boot.StartupInfoLogger [main] Starting SpringbootApplication using Java 11.0.27 on hieph-B360M-D2V with PID 41479 (/home/hieph/Documents/Project/gs-multi-module/complete/dmp_project/target/classes started by hieph in /home/hieph/Documents/Project/gs-multi-module/complete)
+2025-09-05 16:13:41,632 DEBUG org.springframework.boot.StartupInfoLogger [main] Running with Spring Boot v2.7.18, Spring v5.3.31
+2025-09-05 16:13:41,633 INFO org.springframework.boot.SpringApplication [main] No active profile set, falling back to 1 default profile: "default"
+2025-09-05 16:13:46,445 DEBUG org.springframework.web.filter.GenericFilterBean [main] Filter 'authenticationJwtTokenFilter' configured for use
+2025-09-05 16:13:46,446 DEBUG org.springframework.web.filter.GenericFilterBean [main] Filter 'tenantFilter' configured for use
+2025-09-05 16:13:50,521 ERROR org.springframework.boot.diagnostics.LoggingFailureAnalysisReporter [main] 
+
+***************************
+APPLICATION FAILED TO START
+***************************
+
+Description:
+
+Web server failed to start. Port 6541 was already in use.
+
+Action:
+
+Identify and stop the process that's listening on port 6541 or configure this application to listen on another port.
+
+2025-09-05 16:17:25,610 INFO org.springframework.boot.StartupInfoLogger [main] Starting SpringbootApplication using Java 11.0.27 on hieph-B360M-D2V with PID 42009 (/home/hieph/Documents/Project/gs-multi-module/complete/dmp_project/target/classes started by hieph in /home/hieph/Documents/Project/gs-multi-module/complete)
+2025-09-05 16:17:25,624 DEBUG org.springframework.boot.StartupInfoLogger [main] Running with Spring Boot v2.7.18, Spring v5.3.31
+2025-09-05 16:17:25,625 INFO org.springframework.boot.SpringApplication [main] No active profile set, falling back to 1 default profile: "default"
+2025-09-05 16:17:31,244 INFO org.springframework.boot.StartupInfoLogger [main] Starting DemoApplication using Java 11.0.27 on hieph-B360M-D2V with PID 42081 (/home/hieph/Documents/Project/gs-multi-module/complete/dmp_project/target/classes started by hieph in /home/hieph/Documents/Project/gs-multi-module/complete)
+2025-09-05 16:17:31,247 DEBUG org.springframework.boot.StartupInfoLogger [main] Running with Spring Boot v2.7.18, Spring v5.3.31
+2025-09-05 16:17:31,247 INFO org.springframework.boot.SpringApplication [main] No active profile set, falling back to 1 default profile: "default"
+2025-09-05 16:17:36,228 INFO org.springframework.boot.StartupInfoLogger [main] Started DemoApplication in 5.464 seconds (JVM running for 6.024)
+2025-09-05 16:20:45,728 INFO org.springframework.boot.StartupInfoLogger [main] Starting DemoApplication using Java 11.0.27 on hieph-B360M-D2V with PID 42433 (/home/hieph/Documents/Project/gs-multi-module/complete/dmp_project/target/classes started by hieph in /home/hieph/Documents/Project/gs-multi-module/complete)
+2025-09-05 16:20:45,730 DEBUG org.springframework.boot.StartupInfoLogger [main] Running with Spring Boot v2.7.18, Spring v5.3.31
+2025-09-05 16:20:45,731 INFO org.springframework.boot.SpringApplication [main] No active profile set, falling back to 1 default profile: "default"
+2025-09-05 16:20:50,745 INFO org.springframework.boot.StartupInfoLogger [main] Started DemoApplication in 5.461 seconds (JVM running for 5.994)
+2025-09-05 16:23:20,742 INFO org.springframework.boot.StartupInfoLogger [main] Starting DemoApplication using Java 11.0.27 on hieph-B360M-D2V with PID 42656 (/home/hieph/Documents/Project/gs-multi-module/complete/dmp_project/target/classes started by hieph in /home/hieph/Documents/Project/gs-multi-module/complete)
+2025-09-05 16:23:20,747 DEBUG org.springframework.boot.StartupInfoLogger [main] Running with Spring Boot v2.7.18, Spring v5.3.31
+2025-09-05 16:23:20,747 INFO org.springframework.boot.SpringApplication [main] No active profile set, falling back to 1 default profile: "default"
+2025-09-05 16:23:26,020 INFO org.springframework.boot.StartupInfoLogger [main] Started DemoApplication in 5.768 seconds (JVM running for 6.422)
+2025-09-05 16:25:03,968 INFO org.springframework.boot.StartupInfoLogger [main] Starting SpringbootApplication using Java 11.0.27 on hieph-B360M-D2V with PID 42886 (/home/hieph/Documents/Project/gs-multi-module/complete/dmp_project/target/classes started by hieph in /home/hieph/Documents/Project/gs-multi-module/complete)
+2025-09-05 16:25:03,975 DEBUG org.springframework.boot.StartupInfoLogger [main] Running with Spring Boot v2.7.18, Spring v5.3.31
+2025-09-05 16:25:03,975 INFO org.springframework.boot.SpringApplication [main] No active profile set, falling back to 1 default profile: "default"
+2025-09-05 16:25:07,991 DEBUG org.springframework.web.filter.GenericFilterBean [main] Filter 'authenticationJwtTokenFilter' configured for use
+2025-09-05 16:25:07,991 DEBUG org.springframework.web.filter.GenericFilterBean [main] Filter 'tenantFilter' configured for use
+2025-09-05 16:25:11,950 INFO org.springframework.boot.StartupInfoLogger [main] Started SpringbootApplication in 8.437 seconds (JVM running for 8.948)
+2025-09-05 16:26:27,154 INFO org.springframework.boot.StartupInfoLogger [main] Starting DemoApplication using Java 11.0.27 on hieph-B360M-D2V with PID 43117 (/home/hieph/Documents/Project/gs-multi-module/complete/dmp_project/target/classes started by hieph in /home/hieph/Documents/Project/gs-multi-module/complete)
+2025-09-05 16:26:27,159 DEBUG org.springframework.boot.StartupInfoLogger [main] Running with Spring Boot v2.7.18, Spring v5.3.31
+2025-09-05 16:26:27,159 INFO org.springframework.boot.SpringApplication [main] No active profile set, falling back to 1 default profile: "default"
+2025-09-05 16:26:31,094 DEBUG org.springframework.web.filter.GenericFilterBean [main] Filter 'authenticationJwtTokenFilter' configured for use
+2025-09-05 16:26:31,095 DEBUG org.springframework.web.filter.GenericFilterBean [main] Filter 'tenantFilter' configured for use
+2025-09-05 16:26:35,017 ERROR org.springframework.boot.diagnostics.LoggingFailureAnalysisReporter [main] 
+
+***************************
+APPLICATION FAILED TO START
+***************************
+
+Description:
+
+Web server failed to start. Port 6541 was already in use.
+
+Action:
+
+Identify and stop the process that's listening on port 6541 or configure this application to listen on another port.
+
+2025-09-05 16:26:43,381 INFO org.springframework.boot.StartupInfoLogger [main] Starting SpringbootApplication using Java 11.0.27 on hieph-B360M-D2V with PID 43357 (/home/hieph/Documents/Project/gs-multi-module/complete/dmp_project/target/classes started by hieph in /home/hieph/Documents/Project/gs-multi-module/complete)
+2025-09-05 16:26:43,386 DEBUG org.springframework.boot.StartupInfoLogger [main] Running with Spring Boot v2.7.18, Spring v5.3.31
+2025-09-05 16:26:43,386 INFO org.springframework.boot.SpringApplication [main] No active profile set, falling back to 1 default profile: "default"
+2025-09-05 16:26:47,870 DEBUG org.springframework.web.filter.GenericFilterBean [main] Filter 'authenticationJwtTokenFilter' configured for use
+2025-09-05 16:26:47,871 DEBUG org.springframework.web.filter.GenericFilterBean [main] Filter 'tenantFilter' configured for use
+2025-09-05 16:26:52,330 INFO org.springframework.boot.StartupInfoLogger [main] Started SpringbootApplication in 9.458 seconds (JVM running for 10.021)
+2025-09-05 16:26:54,877 INFO bkav.com.springboot.security.jwt.AuthTokenFilter [http-nio-6541-exec-1] jwt eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJhZG1pbiIsInRva2VuRXhwaXJlVGltZSI6IjIwMjUtMDgtMTlUMTY6MzU6MTMuNTM4MTU5IiwiYW1yIjpbIkJhc2ljQXV0aGVudGljYXRvciJdLCJyb2xlcyI6W10sImlzcyI6Imh0dHBzOi8vaXMtZHhwLmRlbW96b25lLnZuL29hdXRoMi90b2tlbiIsInVzZXJJZCI6NjcsInNpZCI6ImRhMzI3MzYzLTkyMmEtNDExNi1hMWNhLWI5NTQwYjFiZTRmMCIsImF1ZCI6IjRmUTZ0YjFzOWRpa0gxbXRHVXFpYjR6RmJwZ2EiLCJvcmdfaWQiOiIxMDA4NGE4ZC0xMTNmLTQyMTEtYTBkNS1lZmUzNmIwODIyMTEiLCJvcmdhbml6YXRpb24iOiJhZG1pbiIsIm9yZ19uYW1lIjoiU3VwZXIiLCJleHAiOjE3NTU1OTYxMTMsImlhdCI6MTc1NTU5NDMxMywidGVuYW50IjoiMWYyOTg3YjQtODJhNS00MWVmLTkxYTAtOWNkOTVlNWE1OGQ1In0.JNMu3wnSif4W_MjJd-D_2NxkdwzO14A2lbRauZIwYfc
+2025-09-05 16:26:54,915 INFO bkav.com.springboot.tenant.TenantInterceptor [http-nio-6541-exec-1] ✅ Enabling tenant filter with tenantId: 1f2987b4-82a5-41ef-91a0-9cd95e5a58d5
+2025-09-05 16:26:54,916 INFO bkav.com.springboot.tenant.TenantInterceptor [http-nio-6541-exec-1] ✅ Tenant filter enabled successfully
+2025-09-05 16:26:54,928 INFO bkav.com.springboot.security.jwt.AuthTokenFilter [http-nio-6541-exec-4] jwt eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJhZG1pbiIsInRva2VuRXhwaXJlVGltZSI6IjIwMjUtMDgtMTlUMTY6MzU6MTMuNTM4MTU5IiwiYW1yIjpbIkJhc2ljQXV0aGVudGljYXRvciJdLCJyb2xlcyI6W10sImlzcyI6Imh0dHBzOi8vaXMtZHhwLmRlbW96b25lLnZuL29hdXRoMi90b2tlbiIsInVzZXJJZCI6NjcsInNpZCI6ImRhMzI3MzYzLTkyMmEtNDExNi1hMWNhLWI5NTQwYjFiZTRmMCIsImF1ZCI6IjRmUTZ0YjFzOWRpa0gxbXRHVXFpYjR6RmJwZ2EiLCJvcmdfaWQiOiIxMDA4NGE4ZC0xMTNmLTQyMTEtYTBkNS1lZmUzNmIwODIyMTEiLCJvcmdhbml6YXRpb24iOiJhZG1pbiIsIm9yZ19uYW1lIjoiU3VwZXIiLCJleHAiOjE3NTU1OTYxMTMsImlhdCI6MTc1NTU5NDMxMywidGVuYW50IjoiMWYyOTg3YjQtODJhNS00MWVmLTkxYTAtOWNkOTVlNWE1OGQ1In0.JNMu3wnSif4W_MjJd-D_2NxkdwzO14A2lbRauZIwYfc
+2025-09-05 16:26:54,929 INFO bkav.com.springboot.tenant.TenantInterceptor [http-nio-6541-exec-4] ✅ Enabling tenant filter with tenantId: 1f2987b4-82a5-41ef-91a0-9cd95e5a58d5
+2025-09-05 16:26:54,929 INFO bkav.com.springboot.tenant.TenantInterceptor [http-nio-6541-exec-4] ✅ Tenant filter enabled successfully
+2025-09-05 16:27:04,975 INFO bkav.com.springboot.security.jwt.AuthTokenFilter [http-nio-6541-exec-9] jwt eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJhZG1pbiIsInRva2VuRXhwaXJlVGltZSI6IjIwMjUtMDgtMTlUMTY6MzU6MTMuNTM4MTU5IiwiYW1yIjpbIkJhc2ljQXV0aGVudGljYXRvciJdLCJyb2xlcyI6W10sImlzcyI6Imh0dHBzOi8vaXMtZHhwLmRlbW96b25lLnZuL29hdXRoMi90b2tlbiIsInVzZXJJZCI6NjcsInNpZCI6ImRhMzI3MzYzLTkyMmEtNDExNi1hMWNhLWI5NTQwYjFiZTRmMCIsImF1ZCI6IjRmUTZ0YjFzOWRpa0gxbXRHVXFpYjR6RmJwZ2EiLCJvcmdfaWQiOiIxMDA4NGE4ZC0xMTNmLTQyMTEtYTBkNS1lZmUzNmIwODIyMTEiLCJvcmdhbml6YXRpb24iOiJhZG1pbiIsIm9yZ19uYW1lIjoiU3VwZXIiLCJleHAiOjE3NTU1OTYxMTMsImlhdCI6MTc1NTU5NDMxMywidGVuYW50IjoiMWYyOTg3YjQtODJhNS00MWVmLTkxYTAtOWNkOTVlNWE1OGQ1In0.JNMu3wnSif4W_MjJd-D_2NxkdwzO14A2lbRauZIwYfc
+2025-09-05 16:27:04,976 INFO bkav.com.springboot.tenant.TenantInterceptor [http-nio-6541-exec-9] ✅ Enabling tenant filter with tenantId: 1f2987b4-82a5-41ef-91a0-9cd95e5a58d5
+2025-09-05 16:27:04,977 INFO bkav.com.springboot.tenant.TenantInterceptor [http-nio-6541-exec-9] ✅ Tenant filter enabled successfully
+2025-09-05 16:27:42,688 INFO bkav.com.springboot.security.jwt.AuthTokenFilter [http-nio-6541-exec-3] jwt eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJhZG1pbiIsInRva2VuRXhwaXJlVGltZSI6IjIwMjUtMDgtMTlUMTY6MzU6MTMuNTM4MTU5IiwiYW1yIjpbIkJhc2ljQXV0aGVudGljYXRvciJdLCJyb2xlcyI6W10sImlzcyI6Imh0dHBzOi8vaXMtZHhwLmRlbW96b25lLnZuL29hdXRoMi90b2tlbiIsInVzZXJJZCI6NjcsInNpZCI6ImRhMzI3MzYzLTkyMmEtNDExNi1hMWNhLWI5NTQwYjFiZTRmMCIsImF1ZCI6IjRmUTZ0YjFzOWRpa0gxbXRHVXFpYjR6RmJwZ2EiLCJvcmdfaWQiOiIxMDA4NGE4ZC0xMTNmLTQyMTEtYTBkNS1lZmUzNmIwODIyMTEiLCJvcmdhbml6YXRpb24iOiJhZG1pbiIsIm9yZ19uYW1lIjoiU3VwZXIiLCJleHAiOjE3NTU1OTYxMTMsImlhdCI6MTc1NTU5NDMxMywidGVuYW50IjoiMWYyOTg3YjQtODJhNS00MWVmLTkxYTAtOWNkOTVlNWE1OGQ1In0.JNMu3wnSif4W_MjJd-D_2NxkdwzO14A2lbRauZIwYfc
+2025-09-05 16:27:42,689 INFO bkav.com.springboot.tenant.TenantInterceptor [http-nio-6541-exec-3] ✅ Enabling tenant filter with tenantId: 1f2987b4-82a5-41ef-91a0-9cd95e5a58d5
+2025-09-05 16:27:42,690 INFO bkav.com.springboot.tenant.TenantInterceptor [http-nio-6541-exec-3] ✅ Tenant filter enabled successfully
+2025-09-05 16:27:43,540 INFO bkav.com.springboot.security.jwt.AuthTokenFilter [http-nio-6541-exec-3] user detail redis ! null
+2025-09-05 16:28:43,616 INFO org.springframework.boot.StartupInfoLogger [main] Starting SpringbootApplication using Java 11.0.27 on hieph-B360M-D2V with PID 43721 (/home/hieph/Documents/Project/gs-multi-module/complete/dmp_project/target/classes started by hieph in /home/hieph/Documents/Project/gs-multi-module/complete)
+2025-09-05 16:28:43,619 DEBUG org.springframework.boot.StartupInfoLogger [main] Running with Spring Boot v2.7.18, Spring v5.3.31
+2025-09-05 16:28:43,620 INFO org.springframework.boot.SpringApplication [main] No active profile set, falling back to 1 default profile: "default"
+2025-09-05 16:28:47,692 DEBUG org.springframework.web.filter.GenericFilterBean [main] Filter 'authenticationJwtTokenFilter' configured for use
+2025-09-05 16:28:47,693 DEBUG org.springframework.web.filter.GenericFilterBean [main] Filter 'tenantFilter' configured for use
+2025-09-05 16:28:51,685 INFO org.springframework.boot.StartupInfoLogger [main] Started SpringbootApplication in 8.587 seconds (JVM running for 9.123)
+2025-09-05 16:28:55,081 INFO bkav.com.springboot.security.jwt.AuthTokenFilter [http-nio-6541-exec-1] jwt eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJhZG1pbiIsInRva2VuRXhwaXJlVGltZSI6IjIwMjUtMDgtMTlUMTY6MzU6MTMuNTM4MTU5IiwiYW1yIjpbIkJhc2ljQXV0aGVudGljYXRvciJdLCJyb2xlcyI6W10sImlzcyI6Imh0dHBzOi8vaXMtZHhwLmRlbW96b25lLnZuL29hdXRoMi90b2tlbiIsInVzZXJJZCI6NjcsInNpZCI6ImRhMzI3MzYzLTkyMmEtNDExNi1hMWNhLWI5NTQwYjFiZTRmMCIsImF1ZCI6IjRmUTZ0YjFzOWRpa0gxbXRHVXFpYjR6RmJwZ2EiLCJvcmdfaWQiOiIxMDA4NGE4ZC0xMTNmLTQyMTEtYTBkNS1lZmUzNmIwODIyMTEiLCJvcmdhbml6YXRpb24iOiJhZG1pbiIsIm9yZ19uYW1lIjoiU3VwZXIiLCJleHAiOjE3NTU1OTYxMTMsImlhdCI6MTc1NTU5NDMxMywidGVuYW50IjoiMWYyOTg3YjQtODJhNS00MWVmLTkxYTAtOWNkOTVlNWE1OGQ1In0.JNMu3wnSif4W_MjJd-D_2NxkdwzO14A2lbRauZIwYfc
+2025-09-05 16:28:55,103 INFO bkav.com.springboot.tenant.TenantInterceptor [http-nio-6541-exec-1] ✅ Enabling tenant filter with tenantId: 1f2987b4-82a5-41ef-91a0-9cd95e5a58d5
+2025-09-05 16:28:55,104 INFO bkav.com.springboot.tenant.TenantInterceptor [http-nio-6541-exec-1] ✅ Tenant filter enabled successfully
+2025-09-05 16:28:55,376 INFO bkav.com.springboot.security.jwt.AuthTokenFilter [http-nio-6541-exec-1] user detail redis ! null
+2025-09-05 16:29:45,467 INFO org.springframework.boot.StartupInfoLogger [main] Starting SpringbootApplication using Java 11.0.27 on hieph-B360M-D2V with PID 43990 (/home/hieph/Documents/Project/gs-multi-module/complete/dmp_project/target/classes started by hieph in /home/hieph/Documents/Project/gs-multi-module/complete)
+2025-09-05 16:29:45,469 DEBUG org.springframework.boot.StartupInfoLogger [main] Running with Spring Boot v2.7.18, Spring v5.3.31
+2025-09-05 16:29:45,470 INFO org.springframework.boot.SpringApplication [main] No active profile set, falling back to 1 default profile: "default"
+2025-09-05 16:29:49,485 DEBUG org.springframework.web.filter.GenericFilterBean [main] Filter 'authenticationJwtTokenFilter' configured for use
+2025-09-05 16:29:49,485 DEBUG org.springframework.web.filter.GenericFilterBean [main] Filter 'tenantFilter' configured for use
+2025-09-05 16:29:53,507 INFO org.springframework.boot.StartupInfoLogger [main] Started SpringbootApplication in 8.471 seconds (JVM running for 9.014)
+2025-09-05 16:29:55,276 INFO bkav.com.springboot.security.jwt.AuthTokenFilter [http-nio-6541-exec-1] jwt eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJhZG1pbiIsInRva2VuRXhwaXJlVGltZSI6IjIwMjUtMDgtMTlUMTY6MzU6MTMuNTM4MTU5IiwiYW1yIjpbIkJhc2ljQXV0aGVudGljYXRvciJdLCJyb2xlcyI6W10sImlzcyI6Imh0dHBzOi8vaXMtZHhwLmRlbW96b25lLnZuL29hdXRoMi90b2tlbiIsInVzZXJJZCI6NjcsInNpZCI6ImRhMzI3MzYzLTkyMmEtNDExNi1hMWNhLWI5NTQwYjFiZTRmMCIsImF1ZCI6IjRmUTZ0YjFzOWRpa0gxbXRHVXFpYjR6RmJwZ2EiLCJvcmdfaWQiOiIxMDA4NGE4ZC0xMTNmLTQyMTEtYTBkNS1lZmUzNmIwODIyMTEiLCJvcmdhbml6YXRpb24iOiJhZG1pbiIsIm9yZ19uYW1lIjoiU3VwZXIiLCJleHAiOjE3NTU1OTYxMTMsImlhdCI6MTc1NTU5NDMxMywidGVuYW50IjoiMWYyOTg3YjQtODJhNS00MWVmLTkxYTAtOWNkOTVlNWE1OGQ1In0.JNMu3wnSif4W_MjJd-D_2NxkdwzO14A2lbRauZIwYfc
+2025-09-05 16:29:55,308 INFO bkav.com.springboot.tenant.TenantInterceptor [http-nio-6541-exec-1] ✅ Enabling tenant filter with tenantId: 1f2987b4-82a5-41ef-91a0-9cd95e5a58d5
+2025-09-05 16:29:55,309 INFO bkav.com.springboot.tenant.TenantInterceptor [http-nio-6541-exec-1] ✅ Tenant filter enabled successfully
+2025-09-05 16:29:55,549 INFO bkav.com.springboot.security.jwt.AuthTokenFilter [http-nio-6541-exec-1] user detail redis ! null
+2025-09-05 16:30:13,970 INFO bkav.com.springboot.security.jwt.AuthTokenFilter [http-nio-6541-exec-6] jwt eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJhZG1pbiIsInRva2VuRXhwaXJlVGltZSI6IjIwMjUtMDgtMTlUMTY6MzU6MTMuNTM4MTU5IiwiYW1yIjpbIkJhc2ljQXV0aGVudGljYXRvciJdLCJyb2xlcyI6W10sImlzcyI6Imh0dHBzOi8vaXMtZHhwLmRlbW96b25lLnZuL29hdXRoMi90b2tlbiIsInVzZXJJZCI6NjcsInNpZCI6ImRhMzI3MzYzLTkyMmEtNDExNi1hMWNhLWI5NTQwYjFiZTRmMCIsImF1ZCI6IjRmUTZ0YjFzOWRpa0gxbXRHVXFpYjR6RmJwZ2EiLCJvcmdfaWQiOiIxMDA4NGE4ZC0xMTNmLTQyMTEtYTBkNS1lZmUzNmIwODIyMTEiLCJvcmdhbml6YXRpb24iOiJhZG1pbiIsIm9yZ19uYW1lIjoiU3VwZXIiLCJleHAiOjE3NTU1OTYxMTMsImlhdCI6MTc1NTU5NDMxMywidGVuYW50IjoiMWYyOTg3YjQtODJhNS00MWVmLTkxYTAtOWNkOTVlNWE1OGQ1In0.JNMu3wnSif4W_MjJd-D_2NxkdwzO14A2lbRauZIwYfc
+2025-09-05 16:30:13,971 INFO bkav.com.springboot.tenant.TenantInterceptor [http-nio-6541-exec-6] ✅ Enabling tenant filter with tenantId: 1f2987b4-82a5-41ef-91a0-9cd95e5a58d5
+2025-09-05 16:30:13,972 INFO bkav.com.springboot.tenant.TenantInterceptor [http-nio-6541-exec-6] ✅ Tenant filter enabled successfully
+2025-09-05 16:30:13,992 INFO bkav.com.springboot.security.jwt.AuthTokenFilter [http-nio-6541-exec-7] jwt eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJhZG1pbiIsInRva2VuRXhwaXJlVGltZSI6IjIwMjUtMDgtMTlUMTY6MzU6MTMuNTM4MTU5IiwiYW1yIjpbIkJhc2ljQXV0aGVudGljYXRvciJdLCJyb2xlcyI6W10sImlzcyI6Imh0dHBzOi8vaXMtZHhwLmRlbW96b25lLnZuL29hdXRoMi90b2tlbiIsInVzZXJJZCI6NjcsInNpZCI6ImRhMzI3MzYzLTkyMmEtNDExNi1hMWNhLWI5NTQwYjFiZTRmMCIsImF1ZCI6IjRmUTZ0YjFzOWRpa0gxbXRHVXFpYjR6RmJwZ2EiLCJvcmdfaWQiOiIxMDA4NGE4ZC0xMTNmLTQyMTEtYTBkNS1lZmUzNmIwODIyMTEiLCJvcmdhbml6YXRpb24iOiJhZG1pbiIsIm9yZ19uYW1lIjoiU3VwZXIiLCJleHAiOjE3NTU1OTYxMTMsImlhdCI6MTc1NTU5NDMxMywidGVuYW50IjoiMWYyOTg3YjQtODJhNS00MWVmLTkxYTAtOWNkOTVlNWE1OGQ1In0.JNMu3wnSif4W_MjJd-D_2NxkdwzO14A2lbRauZIwYfc
+2025-09-05 16:30:13,995 INFO bkav.com.springboot.tenant.TenantInterceptor [http-nio-6541-exec-7] ✅ Enabling tenant filter with tenantId: 1f2987b4-82a5-41ef-91a0-9cd95e5a58d5
+2025-09-05 16:30:13,995 INFO bkav.com.springboot.tenant.TenantInterceptor [http-nio-6541-exec-7] ✅ Tenant filter enabled successfully
+2025-09-05 16:33:05,993 INFO org.springframework.boot.StartupInfoLogger [main] Starting SpringbootApplication using Java 11.0.27 on hieph-B360M-D2V with PID 44262 (/home/hieph/Documents/Project/gs-multi-module/complete/dmp_project/target/classes started by hieph in /home/hieph/Documents/Project/gs-multi-module/complete)
+2025-09-05 16:33:05,995 DEBUG org.springframework.boot.StartupInfoLogger [main] Running with Spring Boot v2.7.18, Spring v5.3.31
+2025-09-05 16:33:05,996 INFO org.springframework.boot.SpringApplication [main] No active profile set, falling back to 1 default profile: "default"
+2025-09-05 16:33:09,763 DEBUG org.springframework.web.filter.GenericFilterBean [main] Filter 'authenticationJwtTokenFilter' configured for use
+2025-09-05 16:33:09,764 DEBUG org.springframework.web.filter.GenericFilterBean [main] Filter 'tenantFilter' configured for use
+2025-09-05 16:33:13,530 INFO org.springframework.boot.StartupInfoLogger [main] Started SpringbootApplication in 8.055 seconds (JVM running for 8.616)
+2025-09-05 16:33:15,174 INFO bkav.com.springboot.security.jwt.AuthTokenFilter [http-nio-6541-exec-3] jwt eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJhZG1pbiIsInRva2VuRXhwaXJlVGltZSI6IjIwMjUtMDgtMTlUMTY6MzU6MTMuNTM4MTU5IiwiYW1yIjpbIkJhc2ljQXV0aGVudGljYXRvciJdLCJyb2xlcyI6W10sImlzcyI6Imh0dHBzOi8vaXMtZHhwLmRlbW96b25lLnZuL29hdXRoMi90b2tlbiIsInVzZXJJZCI6NjcsInNpZCI6ImRhMzI3MzYzLTkyMmEtNDExNi1hMWNhLWI5NTQwYjFiZTRmMCIsImF1ZCI6IjRmUTZ0YjFzOWRpa0gxbXRHVXFpYjR6RmJwZ2EiLCJvcmdfaWQiOiIxMDA4NGE4ZC0xMTNmLTQyMTEtYTBkNS1lZmUzNmIwODIyMTEiLCJvcmdhbml6YXRpb24iOiJhZG1pbiIsIm9yZ19uYW1lIjoiU3VwZXIiLCJleHAiOjE3NTU1OTYxMTMsImlhdCI6MTc1NTU5NDMxMywidGVuYW50IjoiMWYyOTg3YjQtODJhNS00MWVmLTkxYTAtOWNkOTVlNWE1OGQ1In0.JNMu3wnSif4W_MjJd-D_2NxkdwzO14A2lbRauZIwYfc
+2025-09-05 16:33:15,215 INFO bkav.com.springboot.tenant.TenantInterceptor [http-nio-6541-exec-3] ✅ Enabling tenant filter with tenantId: 1f2987b4-82a5-41ef-91a0-9cd95e5a58d5
+2025-09-05 16:33:15,217 INFO bkav.com.springboot.tenant.TenantInterceptor [http-nio-6541-exec-3] ✅ Tenant filter enabled successfully
+2025-09-05 16:33:15,222 INFO bkav.com.springboot.security.jwt.AuthTokenFilter [http-nio-6541-exec-5] jwt eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJhZG1pbiIsInRva2VuRXhwaXJlVGltZSI6IjIwMjUtMDgtMTlUMTY6MzU6MTMuNTM4MTU5IiwiYW1yIjpbIkJhc2ljQXV0aGVudGljYXRvciJdLCJyb2xlcyI6W10sImlzcyI6Imh0dHBzOi8vaXMtZHhwLmRlbW96b25lLnZuL29hdXRoMi90b2tlbiIsInVzZXJJZCI6NjcsInNpZCI6ImRhMzI3MzYzLTkyMmEtNDExNi1hMWNhLWI5NTQwYjFiZTRmMCIsImF1ZCI6IjRmUTZ0YjFzOWRpa0gxbXRHVXFpYjR6RmJwZ2EiLCJvcmdfaWQiOiIxMDA4NGE4ZC0xMTNmLTQyMTEtYTBkNS1lZmUzNmIwODIyMTEiLCJvcmdhbml6YXRpb24iOiJhZG1pbiIsIm9yZ19uYW1lIjoiU3VwZXIiLCJleHAiOjE3NTU1OTYxMTMsImlhdCI6MTc1NTU5NDMxMywidGVuYW50IjoiMWYyOTg3YjQtODJhNS00MWVmLTkxYTAtOWNkOTVlNWE1OGQ1In0.JNMu3wnSif4W_MjJd-D_2NxkdwzO14A2lbRauZIwYfc
+2025-09-05 16:33:15,223 INFO bkav.com.springboot.tenant.TenantInterceptor [http-nio-6541-exec-5] ✅ Enabling tenant filter with tenantId: 1f2987b4-82a5-41ef-91a0-9cd95e5a58d5
+2025-09-05 16:33:15,223 INFO bkav.com.springboot.tenant.TenantInterceptor [http-nio-6541-exec-5] ✅ Tenant filter enabled successfully
+2025-09-05 16:36:58,684 INFO org.springframework.boot.StartupInfoLogger [main] Starting SpringbootApplication using Java 11.0.27 on hieph-B360M-D2V with PID 44587 (/home/hieph/Documents/Project/gs-multi-module/complete/dmp_project/target/classes started by hieph in /home/hieph/Documents/Project/gs-multi-module/complete)
+2025-09-05 16:36:58,687 DEBUG org.springframework.boot.StartupInfoLogger [main] Running with Spring Boot v2.7.18, Spring v5.3.31
+2025-09-05 16:36:58,688 INFO org.springframework.boot.SpringApplication [main] No active profile set, falling back to 1 default profile: "default"
+2025-09-05 16:37:02,855 DEBUG org.springframework.web.filter.GenericFilterBean [main] Filter 'authenticationJwtTokenFilter' configured for use
+2025-09-05 16:37:02,856 DEBUG org.springframework.web.filter.GenericFilterBean [main] Filter 'tenantFilter' configured for use
+2025-09-05 16:37:06,747 INFO org.springframework.boot.StartupInfoLogger [main] Started SpringbootApplication in 8.729 seconds (JVM running for 9.385)
+2025-09-05 16:37:07,807 INFO bkav.com.springboot.security.jwt.AuthTokenFilter [http-nio-6541-exec-2] jwt eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJhZG1pbiIsInRva2VuRXhwaXJlVGltZSI6IjIwMjUtMDgtMTlUMTY6MzU6MTMuNTM4MTU5IiwiYW1yIjpbIkJhc2ljQXV0aGVudGljYXRvciJdLCJyb2xlcyI6W10sImlzcyI6Imh0dHBzOi8vaXMtZHhwLmRlbW96b25lLnZuL29hdXRoMi90b2tlbiIsInVzZXJJZCI6NjcsInNpZCI6ImRhMzI3MzYzLTkyMmEtNDExNi1hMWNhLWI5NTQwYjFiZTRmMCIsImF1ZCI6IjRmUTZ0YjFzOWRpa0gxbXRHVXFpYjR6RmJwZ2EiLCJvcmdfaWQiOiIxMDA4NGE4ZC0xMTNmLTQyMTEtYTBkNS1lZmUzNmIwODIyMTEiLCJvcmdhbml6YXRpb24iOiJhZG1pbiIsIm9yZ19uYW1lIjoiU3VwZXIiLCJleHAiOjE3NTU1OTYxMTMsImlhdCI6MTc1NTU5NDMxMywidGVuYW50IjoiMWYyOTg3YjQtODJhNS00MWVmLTkxYTAtOWNkOTVlNWE1OGQ1In0.JNMu3wnSif4W_MjJd-D_2NxkdwzO14A2lbRauZIwYfc
+2025-09-05 16:37:07,847 INFO bkav.com.springboot.tenant.TenantInterceptor [http-nio-6541-exec-2] ✅ Enabling tenant filter with tenantId: 1f2987b4-82a5-41ef-91a0-9cd95e5a58d5
+2025-09-05 16:37:07,849 INFO bkav.com.springboot.tenant.TenantInterceptor [http-nio-6541-exec-2] ✅ Tenant filter enabled successfully
+2025-09-05 16:37:07,859 INFO bkav.com.springboot.security.jwt.AuthTokenFilter [http-nio-6541-exec-3] jwt eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJhZG1pbiIsInRva2VuRXhwaXJlVGltZSI6IjIwMjUtMDgtMTlUMTY6MzU6MTMuNTM4MTU5IiwiYW1yIjpbIkJhc2ljQXV0aGVudGljYXRvciJdLCJyb2xlcyI6W10sImlzcyI6Imh0dHBzOi8vaXMtZHhwLmRlbW96b25lLnZuL29hdXRoMi90b2tlbiIsInVzZXJJZCI6NjcsInNpZCI6ImRhMzI3MzYzLTkyMmEtNDExNi1hMWNhLWI5NTQwYjFiZTRmMCIsImF1ZCI6IjRmUTZ0YjFzOWRpa0gxbXRHVXFpYjR6RmJwZ2EiLCJvcmdfaWQiOiIxMDA4NGE4ZC0xMTNmLTQyMTEtYTBkNS1lZmUzNmIwODIyMTEiLCJvcmdhbml6YXRpb24iOiJhZG1pbiIsIm9yZ19uYW1lIjoiU3VwZXIiLCJleHAiOjE3NTU1OTYxMTMsImlhdCI6MTc1NTU5NDMxMywidGVuYW50IjoiMWYyOTg3YjQtODJhNS00MWVmLTkxYTAtOWNkOTVlNWE1OGQ1In0.JNMu3wnSif4W_MjJd-D_2NxkdwzO14A2lbRauZIwYfc
+2025-09-05 16:37:07,860 INFO bkav.com.springboot.tenant.TenantInterceptor [http-nio-6541-exec-3] ✅ Enabling tenant filter with tenantId: 1f2987b4-82a5-41ef-91a0-9cd95e5a58d5
+2025-09-05 16:37:07,860 INFO bkav.com.springboot.tenant.TenantInterceptor [http-nio-6541-exec-3] ✅ Tenant filter enabled successfully
+2025-09-05 16:37:45,006 INFO org.springframework.boot.StartupInfoLogger [main] Starting SpringbootApplication using Java 11.0.27 on hieph-B360M-D2V with PID 44838 (/home/hieph/Documents/Project/gs-multi-module/complete/dmp_project/target/classes started by hieph in /home/hieph/Documents/Project/gs-multi-module/complete)
+2025-09-05 16:37:45,008 DEBUG org.springframework.boot.StartupInfoLogger [main] Running with Spring Boot v2.7.18, Spring v5.3.31
+2025-09-05 16:37:45,009 INFO org.springframework.boot.SpringApplication [main] No active profile set, falling back to 1 default profile: "default"
+2025-09-05 16:37:48,844 DEBUG org.springframework.web.filter.GenericFilterBean [main] Filter 'authenticationJwtTokenFilter' configured for use
+2025-09-05 16:37:48,844 DEBUG org.springframework.web.filter.GenericFilterBean [main] Filter 'tenantFilter' configured for use
+2025-09-05 16:37:52,506 INFO org.springframework.boot.StartupInfoLogger [main] Started SpringbootApplication in 7.914 seconds (JVM running for 8.525)
+2025-09-05 16:38:18,372 INFO bkav.com.springboot.security.jwt.AuthTokenFilter [http-nio-6541-exec-4] jwt eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJhZG1pbiIsInRva2VuRXhwaXJlVGltZSI6IjIwMjUtMDgtMTlUMTY6MzU6MTMuNTM4MTU5IiwiYW1yIjpbIkJhc2ljQXV0aGVudGljYXRvciJdLCJyb2xlcyI6W10sImlzcyI6Imh0dHBzOi8vaXMtZHhwLmRlbW96b25lLnZuL29hdXRoMi90b2tlbiIsInVzZXJJZCI6NjcsInNpZCI6ImRhMzI3MzYzLTkyMmEtNDExNi1hMWNhLWI5NTQwYjFiZTRmMCIsImF1ZCI6IjRmUTZ0YjFzOWRpa0gxbXRHVXFpYjR6RmJwZ2EiLCJvcmdfaWQiOiIxMDA4NGE4ZC0xMTNmLTQyMTEtYTBkNS1lZmUzNmIwODIyMTEiLCJvcmdhbml6YXRpb24iOiJhZG1pbiIsIm9yZ19uYW1lIjoiU3VwZXIiLCJleHAiOjE3NTU1OTYxMTMsImlhdCI6MTc1NTU5NDMxMywidGVuYW50IjoiMWYyOTg3YjQtODJhNS00MWVmLTkxYTAtOWNkOTVlNWE1OGQ1In0.JNMu3wnSif4W_MjJd-D_2NxkdwzO14A2lbRauZIwYfc
+2025-09-05 16:38:18,426 INFO bkav.com.springboot.tenant.TenantInterceptor [http-nio-6541-exec-4] ✅ Enabling tenant filter with tenantId: 1f2987b4-82a5-41ef-91a0-9cd95e5a58d5
+2025-09-05 16:38:18,428 INFO bkav.com.springboot.tenant.TenantInterceptor [http-nio-6541-exec-4] ✅ Tenant filter enabled successfully
+2025-09-05 16:38:18,435 INFO bkav.com.springboot.security.jwt.AuthTokenFilter [http-nio-6541-exec-7] jwt eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJhZG1pbiIsInRva2VuRXhwaXJlVGltZSI6IjIwMjUtMDgtMTlUMTY6MzU6MTMuNTM4MTU5IiwiYW1yIjpbIkJhc2ljQXV0aGVudGljYXRvciJdLCJyb2xlcyI6W10sImlzcyI6Imh0dHBzOi8vaXMtZHhwLmRlbW96b25lLnZuL29hdXRoMi90b2tlbiIsInVzZXJJZCI6NjcsInNpZCI6ImRhMzI3MzYzLTkyMmEtNDExNi1hMWNhLWI5NTQwYjFiZTRmMCIsImF1ZCI6IjRmUTZ0YjFzOWRpa0gxbXRHVXFpYjR6RmJwZ2EiLCJvcmdfaWQiOiIxMDA4NGE4ZC0xMTNmLTQyMTEtYTBkNS1lZmUzNmIwODIyMTEiLCJvcmdhbml6YXRpb24iOiJhZG1pbiIsIm9yZ19uYW1lIjoiU3VwZXIiLCJleHAiOjE3NTU1OTYxMTMsImlhdCI6MTc1NTU5NDMxMywidGVuYW50IjoiMWYyOTg3YjQtODJhNS00MWVmLTkxYTAtOWNkOTVlNWE1OGQ1In0.JNMu3wnSif4W_MjJd-D_2NxkdwzO14A2lbRauZIwYfc
+2025-09-05 16:38:18,436 INFO bkav.com.springboot.tenant.TenantInterceptor [http-nio-6541-exec-7] ✅ Enabling tenant filter with tenantId: 1f2987b4-82a5-41ef-91a0-9cd95e5a58d5
+2025-09-05 16:38:18,437 INFO bkav.com.springboot.tenant.TenantInterceptor [http-nio-6541-exec-7] ✅ Tenant filter enabled successfully
+2025-09-05 16:39:11,200 INFO bkav.com.springboot.security.jwt.AuthTokenFilter [http-nio-6541-exec-9] jwt eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJhZG1pbiIsInRva2VuRXhwaXJlVGltZSI6IjIwMjUtMDgtMTlUMTY6MzU6MTMuNTM4MTU5IiwiYW1yIjpbIkJhc2ljQXV0aGVudGljYXRvciJdLCJyb2xlcyI6W10sImlzcyI6Imh0dHBzOi8vaXMtZHhwLmRlbW96b25lLnZuL29hdXRoMi90b2tlbiIsInVzZXJJZCI6NjcsInNpZCI6ImRhMzI3MzYzLTkyMmEtNDExNi1hMWNhLWI5NTQwYjFiZTRmMCIsImF1ZCI6IjRmUTZ0YjFzOWRpa0gxbXRHVXFpYjR6RmJwZ2EiLCJvcmdfaWQiOiIxMDA4NGE4ZC0xMTNmLTQyMTEtYTBkNS1lZmUzNmIwODIyMTEiLCJvcmdhbml6YXRpb24iOiJhZG1pbiIsIm9yZ19uYW1lIjoiU3VwZXIiLCJleHAiOjE3NTU1OTYxMTMsImlhdCI6MTc1NTU5NDMxMywidGVuYW50IjoiMWYyOTg3YjQtODJhNS00MWVmLTkxYTAtOWNkOTVlNWE1OGQ1In0.JNMu3wnSif4W_MjJd-D_2NxkdwzO14A2lbRauZIwYfc
+2025-09-05 16:39:11,201 INFO bkav.com.springboot.tenant.TenantInterceptor [http-nio-6541-exec-9] ✅ Enabling tenant filter with tenantId: 1f2987b4-82a5-41ef-91a0-9cd95e5a58d5
+2025-09-05 16:39:11,201 INFO bkav.com.springboot.tenant.TenantInterceptor [http-nio-6541-exec-9] ✅ Tenant filter enabled successfully
+2025-09-05 16:39:11,218 INFO bkav.com.springboot.security.jwt.AuthTokenFilter [http-nio-6541-exec-7] jwt eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJhZG1pbiIsInRva2VuRXhwaXJlVGltZSI6IjIwMjUtMDgtMTlUMTY6MzU6MTMuNTM4MTU5IiwiYW1yIjpbIkJhc2ljQXV0aGVudGljYXRvciJdLCJyb2xlcyI6W10sImlzcyI6Imh0dHBzOi8vaXMtZHhwLmRlbW96b25lLnZuL29hdXRoMi90b2tlbiIsInVzZXJJZCI6NjcsInNpZCI6ImRhMzI3MzYzLTkyMmEtNDExNi1hMWNhLWI5NTQwYjFiZTRmMCIsImF1ZCI6IjRmUTZ0YjFzOWRpa0gxbXRHVXFpYjR6RmJwZ2EiLCJvcmdfaWQiOiIxMDA4NGE4ZC0xMTNmLTQyMTEtYTBkNS1lZmUzNmIwODIyMTEiLCJvcmdhbml6YXRpb24iOiJhZG1pbiIsIm9yZ19uYW1lIjoiU3VwZXIiLCJleHAiOjE3NTU1OTYxMTMsImlhdCI6MTc1NTU5NDMxMywidGVuYW50IjoiMWYyOTg3YjQtODJhNS00MWVmLTkxYTAtOWNkOTVlNWE1OGQ1In0.JNMu3wnSif4W_MjJd-D_2NxkdwzO14A2lbRauZIwYfc
+2025-09-05 16:39:11,220 INFO bkav.com.springboot.tenant.TenantInterceptor [http-nio-6541-exec-7] ✅ Enabling tenant filter with tenantId: 1f2987b4-82a5-41ef-91a0-9cd95e5a58d5
+2025-09-05 16:39:11,220 INFO bkav.com.springboot.tenant.TenantInterceptor [http-nio-6541-exec-7] ✅ Tenant filter enabled successfully
+2025-09-05 16:39:17,171 INFO org.springframework.boot.StartupInfoLogger [main] Starting SpringbootApplication using Java 11.0.27 on hieph-B360M-D2V with PID 45070 (/home/hieph/Documents/Project/gs-multi-module/complete/dmp_project/target/classes started by hieph in /home/hieph/Documents/Project/gs-multi-module/complete)
+2025-09-05 16:39:17,175 DEBUG org.springframework.boot.StartupInfoLogger [main] Running with Spring Boot v2.7.18, Spring v5.3.31
+2025-09-05 16:39:17,176 INFO org.springframework.boot.SpringApplication [main] No active profile set, falling back to 1 default profile: "default"
+2025-09-05 16:39:20,913 DEBUG org.springframework.web.filter.GenericFilterBean [main] Filter 'authenticationJwtTokenFilter' configured for use
+2025-09-05 16:39:20,914 DEBUG org.springframework.web.filter.GenericFilterBean [main] Filter 'tenantFilter' configured for use
+2025-09-05 16:39:24,529 INFO org.springframework.boot.StartupInfoLogger [main] Started SpringbootApplication in 7.948 seconds (JVM running for 8.533)
+2025-09-05 16:39:38,525 INFO bkav.com.springboot.security.jwt.AuthTokenFilter [http-nio-6541-exec-2] jwt eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJhZG1pbiIsInRva2VuRXhwaXJlVGltZSI6IjIwMjUtMDgtMTlUMTY6MzU6MTMuNTM4MTU5IiwiYW1yIjpbIkJhc2ljQXV0aGVudGljYXRvciJdLCJyb2xlcyI6W10sImlzcyI6Imh0dHBzOi8vaXMtZHhwLmRlbW96b25lLnZuL29hdXRoMi90b2tlbiIsInVzZXJJZCI6NjcsInNpZCI6ImRhMzI3MzYzLTkyMmEtNDExNi1hMWNhLWI5NTQwYjFiZTRmMCIsImF1ZCI6IjRmUTZ0YjFzOWRpa0gxbXRHVXFpYjR6RmJwZ2EiLCJvcmdfaWQiOiIxMDA4NGE4ZC0xMTNmLTQyMTEtYTBkNS1lZmUzNmIwODIyMTEiLCJvcmdhbml6YXRpb24iOiJhZG1pbiIsIm9yZ19uYW1lIjoiU3VwZXIiLCJleHAiOjE3NTU1OTYxMTMsImlhdCI6MTc1NTU5NDMxMywidGVuYW50IjoiMWYyOTg3YjQtODJhNS00MWVmLTkxYTAtOWNkOTVlNWE1OGQ1In0.JNMu3wnSif4W_MjJd-D_2NxkdwzO14A2lbRauZIwYfc
+2025-09-05 16:39:38,583 INFO bkav.com.springboot.tenant.TenantInterceptor [http-nio-6541-exec-2] ✅ Enabling tenant filter with tenantId: 1f2987b4-82a5-41ef-91a0-9cd95e5a58d5
+2025-09-05 16:39:38,586 INFO bkav.com.springboot.tenant.TenantInterceptor [http-nio-6541-exec-2] ✅ Tenant filter enabled successfully
+2025-09-05 16:39:38,591 INFO bkav.com.springboot.security.jwt.AuthTokenFilter [http-nio-6541-exec-6] jwt eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJhZG1pbiIsInRva2VuRXhwaXJlVGltZSI6IjIwMjUtMDgtMTlUMTY6MzU6MTMuNTM4MTU5IiwiYW1yIjpbIkJhc2ljQXV0aGVudGljYXRvciJdLCJyb2xlcyI6W10sImlzcyI6Imh0dHBzOi8vaXMtZHhwLmRlbW96b25lLnZuL29hdXRoMi90b2tlbiIsInVzZXJJZCI6NjcsInNpZCI6ImRhMzI3MzYzLTkyMmEtNDExNi1hMWNhLWI5NTQwYjFiZTRmMCIsImF1ZCI6IjRmUTZ0YjFzOWRpa0gxbXRHVXFpYjR6RmJwZ2EiLCJvcmdfaWQiOiIxMDA4NGE4ZC0xMTNmLTQyMTEtYTBkNS1lZmUzNmIwODIyMTEiLCJvcmdhbml6YXRpb24iOiJhZG1pbiIsIm9yZ19uYW1lIjoiU3VwZXIiLCJleHAiOjE3NTU1OTYxMTMsImlhdCI6MTc1NTU5NDMxMywidGVuYW50IjoiMWYyOTg3YjQtODJhNS00MWVmLTkxYTAtOWNkOTVlNWE1OGQ1In0.JNMu3wnSif4W_MjJd-D_2NxkdwzO14A2lbRauZIwYfc
+2025-09-05 16:39:38,593 INFO bkav.com.springboot.tenant.TenantInterceptor [http-nio-6541-exec-6] ✅ Enabling tenant filter with tenantId: 1f2987b4-82a5-41ef-91a0-9cd95e5a58d5
+2025-09-05 16:39:38,593 INFO bkav.com.springboot.tenant.TenantInterceptor [http-nio-6541-exec-6] ✅ Tenant filter enabled successfully
+2025-09-05 16:41:58,700 INFO org.springframework.boot.StartupInfoLogger [main] Starting SpringbootApplication using Java 11.0.27 on hieph-B360M-D2V with PID 45340 (/home/hieph/Documents/Project/gs-multi-module/complete/dmp_project/target/classes started by hieph in /home/hieph/Documents/Project/gs-multi-module/complete)
+2025-09-05 16:41:58,704 DEBUG org.springframework.boot.StartupInfoLogger [main] Running with Spring Boot v2.7.18, Spring v5.3.31
+2025-09-05 16:41:58,705 INFO org.springframework.boot.SpringApplication [main] No active profile set, falling back to 1 default profile: "default"
+2025-09-05 16:42:02,603 DEBUG org.springframework.web.filter.GenericFilterBean [main] Filter 'authenticationJwtTokenFilter' configured for use
+2025-09-05 16:42:02,604 DEBUG org.springframework.web.filter.GenericFilterBean [main] Filter 'tenantFilter' configured for use
+2025-09-05 16:42:06,483 INFO org.springframework.boot.StartupInfoLogger [main] Started SpringbootApplication in 8.21 seconds (JVM running for 8.809)
+2025-09-05 16:42:11,069 INFO bkav.com.springboot.security.jwt.AuthTokenFilter [http-nio-6541-exec-4] jwt eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJhZG1pbiIsInRva2VuRXhwaXJlVGltZSI6IjIwMjUtMDgtMTlUMTY6MzU6MTMuNTM4MTU5IiwiYW1yIjpbIkJhc2ljQXV0aGVudGljYXRvciJdLCJyb2xlcyI6W10sImlzcyI6Imh0dHBzOi8vaXMtZHhwLmRlbW96b25lLnZuL29hdXRoMi90b2tlbiIsInVzZXJJZCI6NjcsInNpZCI6ImRhMzI3MzYzLTkyMmEtNDExNi1hMWNhLWI5NTQwYjFiZTRmMCIsImF1ZCI6IjRmUTZ0YjFzOWRpa0gxbXRHVXFpYjR6RmJwZ2EiLCJvcmdfaWQiOiIxMDA4NGE4ZC0xMTNmLTQyMTEtYTBkNS1lZmUzNmIwODIyMTEiLCJvcmdhbml6YXRpb24iOiJhZG1pbiIsIm9yZ19uYW1lIjoiU3VwZXIiLCJleHAiOjE3NTU1OTYxMTMsImlhdCI6MTc1NTU5NDMxMywidGVuYW50IjoiMWYyOTg3YjQtODJhNS00MWVmLTkxYTAtOWNkOTVlNWE1OGQ1In0.JNMu3wnSif4W_MjJd-D_2NxkdwzO14A2lbRauZIwYfc
+2025-09-05 16:42:11,111 INFO bkav.com.springboot.tenant.TenantInterceptor [http-nio-6541-exec-4] ✅ Enabling tenant filter with tenantId: 1f2987b4-82a5-41ef-91a0-9cd95e5a58d5
+2025-09-05 16:42:11,112 INFO bkav.com.springboot.tenant.TenantInterceptor [http-nio-6541-exec-4] ✅ Tenant filter enabled successfully
+2025-09-05 16:42:11,122 INFO bkav.com.springboot.security.jwt.AuthTokenFilter [http-nio-6541-exec-7] jwt eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJhZG1pbiIsInRva2VuRXhwaXJlVGltZSI6IjIwMjUtMDgtMTlUMTY6MzU6MTMuNTM4MTU5IiwiYW1yIjpbIkJhc2ljQXV0aGVudGljYXRvciJdLCJyb2xlcyI6W10sImlzcyI6Imh0dHBzOi8vaXMtZHhwLmRlbW96b25lLnZuL29hdXRoMi90b2tlbiIsInVzZXJJZCI6NjcsInNpZCI6ImRhMzI3MzYzLTkyMmEtNDExNi1hMWNhLWI5NTQwYjFiZTRmMCIsImF1ZCI6IjRmUTZ0YjFzOWRpa0gxbXRHVXFpYjR6RmJwZ2EiLCJvcmdfaWQiOiIxMDA4NGE4ZC0xMTNmLTQyMTEtYTBkNS1lZmUzNmIwODIyMTEiLCJvcmdhbml6YXRpb24iOiJhZG1pbiIsIm9yZ19uYW1lIjoiU3VwZXIiLCJleHAiOjE3NTU1OTYxMTMsImlhdCI6MTc1NTU5NDMxMywidGVuYW50IjoiMWYyOTg3YjQtODJhNS00MWVmLTkxYTAtOWNkOTVlNWE1OGQ1In0.JNMu3wnSif4W_MjJd-D_2NxkdwzO14A2lbRauZIwYfc
+2025-09-05 16:42:11,123 INFO bkav.com.springboot.tenant.TenantInterceptor [http-nio-6541-exec-7] ✅ Enabling tenant filter with tenantId: 1f2987b4-82a5-41ef-91a0-9cd95e5a58d5
+2025-09-05 16:42:11,123 INFO bkav.com.springboot.tenant.TenantInterceptor [http-nio-6541-exec-7] ✅ Tenant filter enabled successfully
+2025-09-05 16:42:28,225 INFO org.springframework.boot.StartupInfoLogger [main] Starting SpringbootApplication using Java 11.0.27 on hieph-B360M-D2V with PID 45582 (/home/hieph/Documents/Project/gs-multi-module/complete/dmp_project/target/classes started by hieph in /home/hieph/Documents/Project/gs-multi-module/complete)
+2025-09-05 16:42:28,227 DEBUG org.springframework.boot.StartupInfoLogger [main] Running with Spring Boot v2.7.18, Spring v5.3.31
+2025-09-05 16:42:28,228 INFO org.springframework.boot.SpringApplication [main] No active profile set, falling back to 1 default profile: "default"
+2025-09-05 16:42:32,065 DEBUG org.springframework.web.filter.GenericFilterBean [main] Filter 'authenticationJwtTokenFilter' configured for use
+2025-09-05 16:42:32,066 DEBUG org.springframework.web.filter.GenericFilterBean [main] Filter 'tenantFilter' configured for use
+2025-09-05 16:42:35,612 INFO org.springframework.boot.StartupInfoLogger [main] Started SpringbootApplication in 7.837 seconds (JVM running for 8.424)
+2025-09-05 16:42:48,759 INFO bkav.com.springboot.security.jwt.AuthTokenFilter [http-nio-6541-exec-4] jwt eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJhZG1pbiIsInRva2VuRXhwaXJlVGltZSI6IjIwMjUtMDgtMTlUMTY6MzU6MTMuNTM4MTU5IiwiYW1yIjpbIkJhc2ljQXV0aGVudGljYXRvciJdLCJyb2xlcyI6W10sImlzcyI6Imh0dHBzOi8vaXMtZHhwLmRlbW96b25lLnZuL29hdXRoMi90b2tlbiIsInVzZXJJZCI6NjcsInNpZCI6ImRhMzI3MzYzLTkyMmEtNDExNi1hMWNhLWI5NTQwYjFiZTRmMCIsImF1ZCI6IjRmUTZ0YjFzOWRpa0gxbXRHVXFpYjR6RmJwZ2EiLCJvcmdfaWQiOiIxMDA4NGE4ZC0xMTNmLTQyMTEtYTBkNS1lZmUzNmIwODIyMTEiLCJvcmdhbml6YXRpb24iOiJhZG1pbiIsIm9yZ19uYW1lIjoiU3VwZXIiLCJleHAiOjE3NTU1OTYxMTMsImlhdCI6MTc1NTU5NDMxMywidGVuYW50IjoiMWYyOTg3YjQtODJhNS00MWVmLTkxYTAtOWNkOTVlNWE1OGQ1In0.JNMu3wnSif4W_MjJd-D_2NxkdwzO14A2lbRauZIwYfc
+2025-09-05 16:42:48,806 INFO bkav.com.springboot.tenant.TenantInterceptor [http-nio-6541-exec-4] ✅ Enabling tenant filter with tenantId: 1f2987b4-82a5-41ef-91a0-9cd95e5a58d5
+2025-09-05 16:42:48,807 INFO bkav.com.springboot.tenant.TenantInterceptor [http-nio-6541-exec-4] ✅ Tenant filter enabled successfully
+2025-09-05 16:42:48,823 INFO bkav.com.springboot.security.jwt.AuthTokenFilter [http-nio-6541-exec-8] jwt eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJhZG1pbiIsInRva2VuRXhwaXJlVGltZSI6IjIwMjUtMDgtMTlUMTY6MzU6MTMuNTM4MTU5IiwiYW1yIjpbIkJhc2ljQXV0aGVudGljYXRvciJdLCJyb2xlcyI6W10sImlzcyI6Imh0dHBzOi8vaXMtZHhwLmRlbW96b25lLnZuL29hdXRoMi90b2tlbiIsInVzZXJJZCI6NjcsInNpZCI6ImRhMzI3MzYzLTkyMmEtNDExNi1hMWNhLWI5NTQwYjFiZTRmMCIsImF1ZCI6IjRmUTZ0YjFzOWRpa0gxbXRHVXFpYjR6RmJwZ2EiLCJvcmdfaWQiOiIxMDA4NGE4ZC0xMTNmLTQyMTEtYTBkNS1lZmUzNmIwODIyMTEiLCJvcmdhbml6YXRpb24iOiJhZG1pbiIsIm9yZ19uYW1lIjoiU3VwZXIiLCJleHAiOjE3NTU1OTYxMTMsImlhdCI6MTc1NTU5NDMxMywidGVuYW50IjoiMWYyOTg3YjQtODJhNS00MWVmLTkxYTAtOWNkOTVlNWE1OGQ1In0.JNMu3wnSif4W_MjJd-D_2NxkdwzO14A2lbRauZIwYfc
+2025-09-05 16:42:48,824 INFO bkav.com.springboot.tenant.TenantInterceptor [http-nio-6541-exec-8] ✅ Enabling tenant filter with tenantId: 1f2987b4-82a5-41ef-91a0-9cd95e5a58d5
+2025-09-05 16:42:48,824 INFO bkav.com.springboot.tenant.TenantInterceptor [http-nio-6541-exec-8] ✅ Tenant filter enabled successfully
+2025-09-05 16:48:16,049 INFO bkav.com.springboot.security.jwt.AuthTokenFilter [http-nio-6541-exec-3] jwt eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJhZG1pbiIsInRva2VuRXhwaXJlVGltZSI6IjIwMjUtMDgtMTlUMTY6MzU6MTMuNTM4MTU5IiwiYW1yIjpbIkJhc2ljQXV0aGVudGljYXRvciJdLCJyb2xlcyI6W10sImlzcyI6Imh0dHBzOi8vaXMtZHhwLmRlbW96b25lLnZuL29hdXRoMi90b2tlbiIsInVzZXJJZCI6NjcsInNpZCI6ImRhMzI3MzYzLTkyMmEtNDExNi1hMWNhLWI5NTQwYjFiZTRmMCIsImF1ZCI6IjRmUTZ0YjFzOWRpa0gxbXRHVXFpYjR6RmJwZ2EiLCJvcmdfaWQiOiIxMDA4NGE4ZC0xMTNmLTQyMTEtYTBkNS1lZmUzNmIwODIyMTEiLCJvcmdhbml6YXRpb24iOiJhZG1pbiIsIm9yZ19uYW1lIjoiU3VwZXIiLCJleHAiOjE3NTU1OTYxMTMsImlhdCI6MTc1NTU5NDMxMywidGVuYW50IjoiMWYyOTg3YjQtODJhNS00MWVmLTkxYTAtOWNkOTVlNWE1OGQ1In0.JNMu3wnSif4W_MjJd-D_2NxkdwzO14A2lbRauZIwYfc
+2025-09-05 16:48:16,050 INFO bkav.com.springboot.tenant.TenantInterceptor [http-nio-6541-exec-3] ✅ Enabling tenant filter with tenantId: 1f2987b4-82a5-41ef-91a0-9cd95e5a58d5
+2025-09-05 16:48:16,050 INFO bkav.com.springboot.tenant.TenantInterceptor [http-nio-6541-exec-3] ✅ Tenant filter enabled successfully
+2025-09-05 16:48:26,868 INFO org.springframework.boot.StartupInfoLogger [main] Starting SpringbootApplication using Java 11.0.27 on hieph-B360M-D2V with PID 45936 (/home/hieph/Documents/Project/gs-multi-module/complete/dmp_project/target/classes started by hieph in /home/hieph/Documents/Project/gs-multi-module/complete)
+2025-09-05 16:48:26,873 DEBUG org.springframework.boot.StartupInfoLogger [main] Running with Spring Boot v2.7.18, Spring v5.3.31
+2025-09-05 16:48:26,873 INFO org.springframework.boot.SpringApplication [main] No active profile set, falling back to 1 default profile: "default"
+2025-09-05 16:48:30,873 DEBUG org.springframework.web.filter.GenericFilterBean [main] Filter 'authenticationJwtTokenFilter' configured for use
+2025-09-05 16:48:30,874 DEBUG org.springframework.web.filter.GenericFilterBean [main] Filter 'tenantFilter' configured for use
+2025-09-05 16:48:34,580 INFO org.springframework.boot.StartupInfoLogger [main] Started SpringbootApplication in 8.188 seconds (JVM running for 8.816)
+2025-09-05 16:49:10,319 INFO org.springframework.boot.StartupInfoLogger [main] Starting SpringbootApplication using Java 11.0.27 on hieph-B360M-D2V with PID 46191 (/home/hieph/Documents/Project/gs-multi-module/complete/dmp_project/target/classes started by hieph in /home/hieph/Documents/Project/gs-multi-module/complete)
+2025-09-05 16:49:10,329 DEBUG org.springframework.boot.StartupInfoLogger [main] Running with Spring Boot v2.7.18, Spring v5.3.31
+2025-09-05 16:49:10,330 INFO org.springframework.boot.SpringApplication [main] No active profile set, falling back to 1 default profile: "default"
+2025-09-05 16:49:14,251 DEBUG org.springframework.web.filter.GenericFilterBean [main] Filter 'authenticationJwtTokenFilter' configured for use
+2025-09-05 16:49:14,252 DEBUG org.springframework.web.filter.GenericFilterBean [main] Filter 'tenantFilter' configured for use
+2025-09-05 16:49:17,879 INFO org.springframework.boot.StartupInfoLogger [main] Started SpringbootApplication in 8.177 seconds (JVM running for 8.705)
+2025-09-05 16:49:52,487 INFO org.springframework.boot.StartupInfoLogger [main] Starting SpringbootApplication using Java 11.0.27 on hieph-B360M-D2V with PID 46445 (/home/hieph/Documents/Project/gs-multi-module/complete/dmp_project/target/classes started by hieph in /home/hieph/Documents/Project/gs-multi-module/complete)
+2025-09-05 16:49:52,490 DEBUG org.springframework.boot.StartupInfoLogger [main] Running with Spring Boot v2.7.18, Spring v5.3.31
+2025-09-05 16:49:52,491 INFO org.springframework.boot.SpringApplication [main] No active profile set, falling back to 1 default profile: "default"
+2025-09-05 16:49:56,689 DEBUG org.springframework.web.filter.GenericFilterBean [main] Filter 'authenticationJwtTokenFilter' configured for use
+2025-09-05 16:49:56,690 DEBUG org.springframework.web.filter.GenericFilterBean [main] Filter 'tenantFilter' configured for use
+2025-09-05 16:50:00,534 INFO org.springframework.boot.StartupInfoLogger [main] Started SpringbootApplication in 8.712 seconds (JVM running for 9.405)
+2025-09-05 16:50:15,770 INFO bkav.com.springboot.security.jwt.AuthTokenFilter [http-nio-6541-exec-4] jwt eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJhZG1pbiIsInRva2VuRXhwaXJlVGltZSI6IjIwMjUtMDgtMTlUMTY6MzU6MTMuNTM4MTU5IiwiYW1yIjpbIkJhc2ljQXV0aGVudGljYXRvciJdLCJyb2xlcyI6W10sImlzcyI6Imh0dHBzOi8vaXMtZHhwLmRlbW96b25lLnZuL29hdXRoMi90b2tlbiIsInVzZXJJZCI6NjcsInNpZCI6ImRhMzI3MzYzLTkyMmEtNDExNi1hMWNhLWI5NTQwYjFiZTRmMCIsImF1ZCI6IjRmUTZ0YjFzOWRpa0gxbXRHVXFpYjR6RmJwZ2EiLCJvcmdfaWQiOiIxMDA4NGE4ZC0xMTNmLTQyMTEtYTBkNS1lZmUzNmIwODIyMTEiLCJvcmdhbml6YXRpb24iOiJhZG1pbiIsIm9yZ19uYW1lIjoiU3VwZXIiLCJleHAiOjE3NTU1OTYxMTMsImlhdCI6MTc1NTU5NDMxMywidGVuYW50IjoiMWYyOTg3YjQtODJhNS00MWVmLTkxYTAtOWNkOTVlNWE1OGQ1In0.JNMu3wnSif4W_MjJd-D_2NxkdwzO14A2lbRauZIwYfc
+2025-09-05 16:50:15,860 INFO bkav.com.springboot.tenant.TenantInterceptor [http-nio-6541-exec-4] ✅ Enabling tenant filter with tenantId: 1f2987b4-82a5-41ef-91a0-9cd95e5a58d5
+2025-09-05 16:50:15,862 INFO bkav.com.springboot.tenant.TenantInterceptor [http-nio-6541-exec-4] ✅ Tenant filter enabled successfully
+2025-09-05 16:50:15,870 INFO bkav.com.springboot.security.jwt.AuthTokenFilter [http-nio-6541-exec-7] jwt eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJhZG1pbiIsInRva2VuRXhwaXJlVGltZSI6IjIwMjUtMDgtMTlUMTY6MzU6MTMuNTM4MTU5IiwiYW1yIjpbIkJhc2ljQXV0aGVudGljYXRvciJdLCJyb2xlcyI6W10sImlzcyI6Imh0dHBzOi8vaXMtZHhwLmRlbW96b25lLnZuL29hdXRoMi90b2tlbiIsInVzZXJJZCI6NjcsInNpZCI6ImRhMzI3MzYzLTkyMmEtNDExNi1hMWNhLWI5NTQwYjFiZTRmMCIsImF1ZCI6IjRmUTZ0YjFzOWRpa0gxbXRHVXFpYjR6RmJwZ2EiLCJvcmdfaWQiOiIxMDA4NGE4ZC0xMTNmLTQyMTEtYTBkNS1lZmUzNmIwODIyMTEiLCJvcmdhbml6YXRpb24iOiJhZG1pbiIsIm9yZ19uYW1lIjoiU3VwZXIiLCJleHAiOjE3NTU1OTYxMTMsImlhdCI6MTc1NTU5NDMxMywidGVuYW50IjoiMWYyOTg3YjQtODJhNS00MWVmLTkxYTAtOWNkOTVlNWE1OGQ1In0.JNMu3wnSif4W_MjJd-D_2NxkdwzO14A2lbRauZIwYfc
+2025-09-05 16:50:15,871 INFO bkav.com.springboot.tenant.TenantInterceptor [http-nio-6541-exec-7] ✅ Enabling tenant filter with tenantId: 1f2987b4-82a5-41ef-91a0-9cd95e5a58d5
+2025-09-05 16:50:15,871 INFO bkav.com.springboot.tenant.TenantInterceptor [http-nio-6541-exec-7] ✅ Tenant filter enabled successfully
